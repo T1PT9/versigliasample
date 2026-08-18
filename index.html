@@ -1,0 +1,99 @@
+<html>
+	<head>
+	<style>
+		.oraiz{
+			font-size:40px;
+			background:red;
+			color:blue;
+			text-align:center;
+			width:500px;
+			margin:auto;
+			text-decoration:underline overline;
+			padding:10px;
+		}
+		.butonton{
+			width:500px;
+			margin:auto;
+			text-align:center;
+			background:yellow;
+			padding:10px;
+			margin-top:10px;
+		
+		}
+		.cssheading{
+			width:500px;
+			background:black;
+			color:white;
+			font-size:30px;
+			font-weight:bold;
+			margin:auto;
+			text-align:center;
+			padding:10px;
+		
+		}
+		.cssmessage{
+			width:500px;
+			margin:auto;
+			background:pink;
+			color:green;
+			font-size:25px;
+			padding:10px;
+			border:5px solid blue;
+			border-radius:25px;
+		
+		}
+		
+	</style>
+		<title>JAVA SCRIPT SAMPLE</title>
+	</head>
+<body>
+<h1 class=oraiz>ORAIZ COMPUTER PT</h1>
+<div class=butonton>
+	<input type=button value="die with a smile" Onclick="showMessage('Smile')">
+	<input type=button value="Mariposa" Onclick="showMessage('Mar')">
+	<input type=button value="Twinkle" Onclick="showMessage('Twinkle')">
+	
+	
+	
+	
+</div>
+	<div id="jsheading" class="cssheading"></div>
+	 <div id="jsmessage" class="cssmessage"></div>
+	
+	
+	
+	
+	
+	<script>
+    function showMessage(topic) {
+		const messageDivheading = document.getElementById('jsheading');
+        const messageDiv = document.getElementById('jsmessage');
+		
+        let message = '';
+		let heading = '';
+
+        switch(topic) {
+            case 'Smile':
+                message = 'I I just woke up from a dream Where you and I had to say goodbye And I dont know what it all means But since I survived I realized Wherever you go thats where Ill follow Nobodys promised tomorrow So Ima love you every night like its the last night Like its the last night If the world was ending Id wanna be next to you If the party was over and our time on Earth was through Id wanna hold you just for a while and die with a smile If the world was ending Id wanna be next to you (Ooh) Oh lost lost in the words that we scream I dont even wanna do this anymore Cause you already know what you mean to me And our loves the only war worth fighting for Wherever you go thats where Ill follow Nobodys promised tomorrow So Ima love you every night like its the last night Like its the last night If the world was ending Id wanna be next to you If the party was over and our time on Earth was through Id wanna hold you just for a while and die with a smile If the world was ending Id wanna be next to you Right next to you Next to you Right next to you Oh-oh oh If the world was ending Id wanna be next to you If the party was over and our time on Earth was through Id wanna hold you just for a while and die with a smile If the world was ending Id wanna be next to you If the world was ending Id wanna be next to you (Ooh) Id wanna be next to you';
+               heading = 'DIE WIH A SMILE';
+			   break;
+            case 'Mar':
+                message = 'I cant wait for you to come my way Ive been far away but Ill keep running Just to find a way to you til then I been running from it tired of running from it Scared of feeling something Now Im stuck and tryna get up out of this hole I tried to be strong I tried to make it work But Ive been feeling too numb Skies are bleeding on me Whyd you leave me lonely? Feeling Whitney Stoney Now Im stuck and wonder where I ever went wrong How could I be strong? Im fighting for your love I cant wait for you to come my way Ive been far away but Ill keep running Just to find a way to you til then I dont see light in your love anymore There aint no reason in pouring a four I dont like feelings or feeling like running from something And feeling so out of control I know that the feelings are gone Im spending too much time alone Im hoping you pick up the phone And ring me when you wanna stay overnight My shoulders right my baby is all that I want And Ill play them all of my favorite songs That lady is my favorite one I cant wait for you to come my way Ive been far away but Ill keep runnin Just to find a way to you til then Aint never gonna let you go Got my heart NASCAR racing Johnny never fading He just left you hanging Fiending for your love All worth it for the waiting Give you what you need (give you what you need) Take you where he wont (take you where he wont) Can feel it when were all alone Know youre wanting something more my heart is like an open door Just ring me when you wanna go Ill wait til youre home Hold a place til youre coming home Show you where the garden grows Just ring me when you wanna go I cant wait for you to come my way Ive been far away but Ill keep running Just to find a way to you til then'; 
+				 heading = 'Mariposa';
+                break;
+			 case 'Twinkle':
+                message = 'Twinkle Twinkle Little Star How I wonder what you are Up above the world so high Like a diamond in the sky Twinkle Twinkle Little Star How I wonder what you are! Twinkle Twinkle Little Star How I wonder what you are Up above the world so high Like a diamond in the sky Twinkle Twinkle Little Star How I wonder what you are!'; 
+				 heading = 'TWINKLE TWINKLE LITTLE STAR';
+                break;
+				
+				
+          
+        }
+		
+    
+		messageDivheading.textContent = heading;
+        messageDiv.textContent = message;
+    }
+</script>
+</body>
+</html>
